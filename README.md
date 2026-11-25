@@ -62,6 +62,3 @@ To run the regression check:
 gcc -std=c11 -fopenmp -O3 -o origr original-with-readouts/qfind.c
 tools/regress.sh current ./origr      # every line should say OK
 ```
-
-Developer notes (how qfind works internally, open items, rejected experiments in `experiments/`) are in
-`HANDOFF.md`.
