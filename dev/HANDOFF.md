@@ -155,4 +155,4 @@ All measured; the numbers are in CHANGES.md section 9.
 
 ## 9. Prompt to paste into the new chat
 
-> I'm continuing a project optimizing qfind 2.4b (Game of Life spaceship search, C/OpenMP). The attached zip has everything. Read HANDOFF.md first, then current/CHANGES.md. The latest source is in current/ (build with `-DINNER_SPLIT`). Before changing anything, run tools/regress.sh against the original-with-readouts build to confirm the current state. Follow the preferences in HANDOFF.md section 8: minimal usage, minimal code changes, document changes in CHANGES.md, label certainty, and preserve exhaustiveness.
+> I'm continuing a project optimizing qfind 2.4b (Game of Life spaceship search, C/OpenMP). The attached zip has everything. Read dev/HANDOFF.md first, then current/CHANGES.md. The latest source is in current/ (build with `-DINNER_SPLIT`). Before changing anything, run tools/regress.sh against the original-with-readouts build to confirm the current state. Follow the preferences in dev/HANDOFF.md section 8: minimal usage, minimal code changes, document changes in CHANGES.md, label certainty, and preserve exhaustiveness.
